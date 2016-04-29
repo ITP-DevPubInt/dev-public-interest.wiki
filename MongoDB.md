@@ -11,6 +11,6 @@ Or on Mac OS X
 
 http://stackoverflow.com/questions/11774887/how-to-stop-mongo-db-in-one-command
 
-MongoDB + AWS documentation:
+## MongoDB + AWS documentation
 * Quickstart: https://docs.aws.amazon.com/quickstart/latest/mongodb/welcome.html
 * Best practices: https://d0.awsstatic.com/whitepapers/AWS_NoSQL_MongoDB.pdf
