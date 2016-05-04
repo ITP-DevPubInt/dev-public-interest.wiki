@@ -19,4 +19,8 @@ to
 ## Start and stop server
 `npm start` and Ctrl + C
  
+## Combining with Twilio
+Sam's 2nd tutorial: https://github.com/sslover/designing-for-data-personalization/blob/master/week10/Twilio-SMS-setup.md
 
+## Editing the .env file
+There's probably a better way to this, but I had to show all hidden files. I followed instructions on this page for Terminal aliases: http://ianlunn.co.uk/articles/quickly-showhide-hidden-files-mac-os-x-mavericks/
