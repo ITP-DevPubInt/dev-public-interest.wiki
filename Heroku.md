@@ -15,5 +15,8 @@ But the other MongoDB instructions said to set the file path to `/data/db`. So i
 `app.db = mongoose.connect(process.env.MONGOLAB_URI);`
 to
 `app.db = mongoose.connect('mongodb://localhost/data/db');`
+
+## Start and stop server
+`npm start` and Ctrl + C
  
 
