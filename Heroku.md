@@ -2,7 +2,7 @@
 https://github.com/sslover/node-express-api-boilerplate
 
 ## Adjusting app.js file
-Since I'd already installed MongoDB using instructions on the MongoDB wiki, I had to adjust Sam's instructions a little. His step 10 says: 
+Since I'd already installed MongoDB using instructions on the MongoDB wiki, I had to adjust Sam's instructions a little because I kept getting an error (described here: http://stackoverflow.com/questions/34232766/mongodb-lib-server-js235-process-nexttick-getaddrinfo-enotfound-error). His step 10 says: 
 
 "Get the Heroku MongoLab connection string into an .env file.
 
