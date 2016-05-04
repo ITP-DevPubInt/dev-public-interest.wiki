@@ -11,7 +11,7 @@ His step 10 says:
 Your connection string to MongoDB will now be in a .env file now (go have a look at the .env file). Your app connects to this database in the app.js file:
 `app.db = mongoose.connect(process.env.MONGOLAB_URI);`"
 
-But the other MongoDB instructions said to set the file path to `\data\db`. So in the app.js file, I changed 
+But the other MongoDB instructions said to set the file path to `/data/db`. So in the app.js file, I changed 
 `app.db = mongoose.connect(process.env.MONGOLAB_URI);`
 to
 `app.db = mongoose.connect('mongodb://localhost/data/db');`
