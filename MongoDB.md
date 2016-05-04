@@ -10,7 +10,3 @@ Or on Mac OS X
 * Kill the process by $ kill <PID> (the Mongo docs have more info on this)
 
 http://stackoverflow.com/questions/11774887/how-to-stop-mongo-db-in-one-command
-
-## MongoDB + AWS
-* Quickstart: https://docs.aws.amazon.com/quickstart/latest/mongodb/welcome.html
-* Best practices: https://d0.awsstatic.com/whitepapers/AWS_NoSQL_MongoDB.pdf
